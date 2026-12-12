@@ -1,11 +1,5 @@
 <h1 align="center">🌍 Hi, I'm Piter!</h1>
 
-<p align="center">
-  🎓 <strong>Computer Science Student</strong> 
-  <br>
-  🌍 From <strong>Brazil</strong> • Living in <strong>Germany</strong>
-</p>
-
 I’m a **Computer Science student**, currently gaining hands-on experience and applying what I learn through real-world projects. My goal is to grow as a **Full-Stack Developer** while strengthening my **problem-solving skills**, software development practices, and knowledge of modern technologies. Before transitioning into tech, I earned a **Bachelor’s degree in Biological Sciences** and a **Master’s degree in Oceanography**. I’m now combining my academic background with my passion for technology as I build my career in **software development**.
 
 </div>
